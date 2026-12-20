@@ -1,6 +1,6 @@
 # Awesome Free AI Tools
 
-30 free AI tools, in one place. Every tool here has a genuine free tier or free plan. No tool asks for a card just to try it.
+31 free AI tools, in one place. Every tool here has a genuine free tier or free plan. No tool asks for a card just to try it.
 
 Free limits change often. Check the tool's own pricing page before you rely on it for important work. Free usually means a daily cap, a lighter model, or a watermark. It is great for everyday work and learning. Do not put private or client data into a free AI tool unless you have checked its privacy settings.
 
@@ -26,6 +26,7 @@ Free limits change often. Check the tool's own pricing page before you rely on i
 | [Le Chat](https://chat.mistral.ai) | Mistral AI assistant with fast answers, web search and image generation | Free tier | Fast chat and web search |
 | [Meta AI](https://meta.ai) | Meta AI assistant for chat, questions and image generation | Free tier | Everyday chat and social image ideas |
 | [Qwen Chat](https://chat.qwen.ai) | Alibaba Qwen chat assistant for writing, coding and questions | Free tier | Chat and code help without a paid plan |
+| [Seb AI](https://sebaioffical.lovable.app) | Browser assistant with separate chat, code and image-generation modes | Free, no signup to start | Everyday questions, coding help and images in one place |
 
 ## Writing
 

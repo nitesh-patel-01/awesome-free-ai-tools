@@ -1,6 +1,6 @@
 {
   "name": "Awesome Free AI Tools",
-  "count": 30,
+  "count": 31,
   "tools": [
     {
       "name": "ChatGPT",
@@ -65,6 +65,14 @@
       "description": "Alibaba Qwen chat assistant for writing, coding and questions.",
       "free": "Free tier",
       "best_for": "Chat and code help without a paid plan"
+    },
+    {
+      "name": "Seb AI",
+      "url": "https://sebaioffical.lovable.app",
+      "category": "chat",
+      "description": "Browser assistant with separate chat, code and image-generation modes.",
+      "free": "Free, no signup to start",
+      "best_for": "Everyday questions, coding help and images in one place"
     },
     {
       "name": "Grammarly",
